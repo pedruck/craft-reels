@@ -5,8 +5,6 @@ Pipeline fixa de reels da **Software Craftsmanship Brasília**
 agentes de IA (Claude Code, Codex, Cursor…). Um vídeo falado de celular entra; sai um reel 1080x1920 de
 **até 60 s**, com a identidade da comunidade, sempre pelas mesmas etapas.
 
-![Os 7 templates na paleta padrão (Catppuccin Mocha), fundo claro e escuro](docs/previas/par-mocha.jpg)
-
 ## O que ele faz
 
 - **Corta** gaguejo, "ééé", silêncio e toda frase que a pessoa marcou com "refaz"/"refaça"; confere cada
